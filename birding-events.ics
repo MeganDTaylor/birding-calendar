@@ -1,0 +1,1064 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//birding-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Birding Events (NoVA)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cb74fbdbc9405d79657f445f@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261205T161500
+DTEND;TZID=America/New_York:20261205T181500
+SUMMARY:Huntley Meadows: Owl Outing
+CATEGORIES:Fairfax County Parks
+LOCATION:Huntley Meadows\, 3701 Lockheed Blvd.\, Alexandria\, VA
+URL:https://www.fairfaxcounty.gov/parks/huntley-meadows/owl-outing/120526
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/huntley-meadows
+ /owl-outing/120526\n\n(Adults) These nocturnal raptors are pair-bonding an
+ d looking for nesting sites…...\nPrice: $14.00
+END:VEVENT
+BEGIN:VEVENT
+UID:3ebcca9cee7c1cdbde9278c2@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261205T113000
+DTEND;TZID=America/New_York:20261205T121500
+SUMMARY:Mason Neck: Ranger Walk and Talk: Bay View Trail
+CATEGORIES:VA State Parks
+LOCATION:Bay View Trailhead\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-17-11-21-03-8
+ 05734-4ae
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-17-11-21-03-805734-4ae\n\nJoin an Interpretive Ranger for an exciti
+ ng guided hike on the Bay View Trail.
+END:VEVENT
+BEGIN:VEVENT
+UID:a9e24b830a02cbd5a3643539@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261205T143000
+DTEND;TZID=America/New_York:20261205T151500
+SUMMARY:Mason Neck: Tree Cookies
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-15-53-38-2
+ 16834-hxa
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-15-53-38-216834-hxa\n\nNot your typical holiday dessert!
+END:VEVENT
+BEGIN:VEVENT
+UID:a5fb4f7ef59243572191a2cd@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261205T090000
+DTEND;TZID=America/New_York:20261205T120000
+SUMMARY:NVBA: General Assembly Watch Party with Virginia Conservation Netwo
+ rk
+CATEGORIES:NVBA
+LOCATION:NVBA Offices\, 11000 Wildlife Center Drive\, Reston\, VA 20190
+URL:https://app.glueup.com/event/general-assembly-preview-198033/#home
+DESCRIPTION:Event page: https://app.glueup.com/event/general-assembly-previ
+ ew-198033/#home\n\nType: Classes & Workshops\nHosted by: Northern Virginia
+  Bird Alliance\, Virginia Conservation Network\n$20 ($5 per ticket goes ba
+ ck to NVBA!)\nNVBA is hosting a General Assembly watch party through Virgi
+ nia Conservation Network. Join us to network with community members and ad
+ vocacy leaders as we learn what environmental issues may come up during th
+ e 2027 GA session.\nListed on: https://www.nvbirdalliance.org/nvba-classes
+ -events
+END:VEVENT
+BEGIN:VEVENT
+UID:814b196688708f350e98d662@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261205T100000
+DTEND;TZID=America/New_York:20261205T120000
+SUMMARY:NVBA: NextGen Visit to the Bird House at Smithsonian's National Zoo
+CATEGORIES:NVBA
+LOCATION:Smithsonian's National Zoo\, 3001 Connecticut Ave NW\, Washington\
+ , D.C.
+URL:https://www.meetup.com/nextgen-birders-for-conservation/events/31748050
+ 9/?response=3&utm_medium=email&utm_source=braze_canvas&utm_campaign=mmrk_a
+ lleng_event_announcement_prod_unfiltered_v7_en&utm_term=promo&utm_content=
+ lp_meetup&dispatch_id=6afd9859c7b3d5f317bf29c1a6a9a607
+DESCRIPTION:Event page: https://www.meetup.com/nextgen-birders-for-conserva
+ tion/events/317480509/?response=3&utm_medium=email&utm_source=braze_canvas
+ &utm_campaign=mmrk_alleng_event_announcement_prod_unfiltered_v7_en&utm_ter
+ m=promo&utm_content=lp_meetup&dispatch_id=6afd9859c7b3d5f317bf29c1a6a9a607
+ \n\nType: NextGen Birders\nRSVP requested!\nJoin NextGen as we take a trip
+  to our National Zoo and visit the Bird House. We will congregate at the B
+ ird House inside the Zoo at 10AM. We will take our time in the Bird House\
+ , observing as much as we can while discussing what we see and taking phot
+ os. Feel free to bring a camera!\nListed on: https://www.nvbirdalliance.or
+ g/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:a64abdfa8a3b26cb4641cb8d@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261205T080000
+DTEND;TZID=America/New_York:20261205T090000
+SUMMARY:Riverbend: Winter Bird Walk
+CATEGORIES:Fairfax County Parks
+LOCATION:Riverbend Park\, 8700 Potomac Hills St.\, Great Falls\, VA 22066
+URL:https://www.fairfaxcounty.gov/parks/riverbend/winter-bird-walk/120526
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/riverbend/winte
+ r-bird-walk/120526\n\n(4-Adult) Take a hike through the woods with a natur
+ alist to listen and look…...\nPrice: $9.00
+END:VEVENT
+BEGIN:VEVENT
+UID:f480a3bed7bfb1b95b325690@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261206T161500
+DTEND;TZID=America/New_York:20261206T174500
+SUMMARY:Huntley Meadows: Family Owl Outing
+CATEGORIES:Fairfax County Parks
+LOCATION:Huntley Meadows\, 3701 Lockheed Blvd.\, Alexandria\, VA
+URL:https://www.fairfaxcounty.gov/parks/huntley-meadows/family-owl-outing/1
+ 20626
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/huntley-meadows
+ /family-owl-outing/120626\n\n(6-Adult) Discover the secret world of owls. 
+ Learn what makes these raptors…...\nPrice: $12.00
+END:VEVENT
+BEGIN:VEVENT
+UID:23e2b1b1aa2474a4de900c95@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261206T143000
+DTEND;TZID=America/New_York:20261206T151500
+SUMMARY:Mason Neck: Keeping Warm
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-15-56-29-9
+ 17197-tc5
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-15-56-29-917197-tc5\n\nTemperatures have dropped\, so it’s imp
+ ortant to know how to stay warm!
+END:VEVENT
+BEGIN:VEVENT
+UID:9edb07346da4f9da80ba7808@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261206T113000
+DTEND;TZID=America/New_York:20261206T121500
+SUMMARY:Mason Neck: Microscope Detectives
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-15-55-13-2
+ 65903-0a8
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-15-55-13-265903-0a8\n\nWith the help of microscopes and magnifyi
+ ng glasses\, we will investigate the unseen side of wildlife living in the
+  park.
+END:VEVENT
+BEGIN:VEVENT
+UID:4aeebd4e90c94674fc01900f@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261208T100000
+DTEND;TZID=America/New_York:20261208T110000
+SUMMARY:Leesylvania: Senior Ranger Series
+CATEGORIES:VA State Parks
+LOCATION:Potomac Place\, Leesylvania State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-10-14-15-26-9
+ 41518-t1v
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-10-14-15-26-941518-t1v\n\nThe Senior Ranger series is geared toward
+ s senior citizens who are interested in learning more about nature\, outdo
+ or skills\, and history.
+END:VEVENT
+BEGIN:VEVENT
+UID:e65336fb4873f6de24bee8c6@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T200000
+SUMMARY:NVBA: Waterfowl Identification with Bill Young
+CATEGORIES:NVBA
+LOCATION:Virtual
+URL:https://www.eventbrite.com/e/waterfowl-identification-with-bill-young-t
+ ickets-2004403265123?aff=erelpanelorg
+DESCRIPTION:Event page: https://www.eventbrite.com/e/waterfowl-identificati
+ on-with-bill-young-tickets-2004403265123?aff=erelpanelorg\n\nType: Classes
+  & Workshops\nHosted by: Northern Virginia Bird Alliance\n$12 members\, $1
+ 8 non-members\nWaterfowl can be easy to see\, but difficult to tell apart.
+  This virtual program will provide techniques for identifying ducks\, gees
+ e\, and swans. It will also show how to identify other species typically s
+ een on the water\, such as loons\, grebes\, cormorants\, and coots. Suitab
+ le for beginning and skilled birders.\nListed on: https://www.nvbirdallian
+ ce.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:d5fc445d277ca14e0750bc3c@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261208T090000
+DTEND;TZID=America/New_York:20261208T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-23-9
+ 15649-ng1
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-23-915649-ng1\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4263634215710285b02351@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261209T093000
+DTEND;TZID=America/New_York:20261209T113000
+SUMMARY:NVBA: Arlington Community Church Invasive Plant Removal
+CATEGORIES:NVBA
+LOCATION:Arlington Community Church\, 6040 Wison Blvd\, Arlington\, VA 2220
+ 5
+URL:https://www.signupgenius.com/go/10C0444AAAF23A6FFCE9-64809935-test#/
+DESCRIPTION:Event page: https://www.signupgenius.com/go/10C0444AAAF23A6FFCE
+ 9-64809935-test#/\n\nType: Habitat Restoration\nHelp improve wildlife habi
+ tat at Arlington Community Church\, part of the Reeves Run Corridor in Arl
+ ington.\nListed on: https://www.nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:6aa500f96d9c797556a7e49d@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261211T100000
+DTEND;TZID=America/New_York:20261211T110000
+SUMMARY:Leesylvania: Homeschool Series: Owl Pellet Dissection
+CATEGORIES:VA State Parks
+LOCATION:Potomac Place\, Leesylvania State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-10-14-21-31-6
+ 10407-mvz
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-10-14-21-31-610407-mvz\n\nJoin a ranger to learn about science\, hi
+ story\, and nature at Leesylvania State Park!
+END:VEVENT
+BEGIN:VEVENT
+UID:55a48ca73967731016ca0316@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T110000
+SUMMARY:NVBA: Ducks and Winter Waterfowl Walk
+CATEGORIES:NVBA
+LOCATION:Leesylvania State Park
+URL:https://www.eventbrite.com/e/2004075135679?aff=oddtdtcreator
+DESCRIPTION:Event page: https://www.eventbrite.com/e/2004075135679?aff=oddt
+ dtcreator\n\nType: Bird Outings\nHosted by: Northern Virginia Bird Allianc
+ e\nFREE\nJoin our Board member Andreas Seiter for a beginner-friendly bird
+  outing focused on ducks and winter waterfowl that will likely also offer 
+ views of woodpeckers\, sparrows and other wintering songbirds. Eagles and 
+ hawks are a common sight as well.\nListed on: https://www.nvbirdalliance.o
+ rg/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:8c25e82fe50c657c48fc562c@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261211T140000
+DTEND;TZID=America/New_York:20261211T150000
+SUMMARY:Sky Meadows: Critter Chow
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Sky Meadows State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-01-06-11-56-40-2
+ 22758-v3y
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-01-06-11-56-40-222758-v3y\n\nMeet Gertie and Birdie\, our Educational 
+ Ambassadors\, and interact with our knowledgeable rangers while they care 
+ for these beloved critters.
+END:VEVENT
+BEGIN:VEVENT
+UID:5478214485efc798efcc334b@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261212T113000
+DTEND;TZID=America/New_York:20261212T133000
+SUMMARY:Mason Neck: Ranger at the Refuge: Tundra Swans
+CATEGORIES:VA State Parks
+LOCATION:Woodmarsh Trail Observation Deck at Elizabeth Hartwell Refuge\, Ma
+ son Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-15-59-30-2
+ 02328-qb9
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-15-59-30-202328-qb9\n\nTundra Swans are known for their striking
+  white plumage and long\, graceful necks\, making them a favorite among bi
+ rdwatchers.
+END:VEVENT
+BEGIN:VEVENT
+UID:65933c5cd1677c141824db29@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T150000
+SUMMARY:Sky Meadows: Don't Fly Away!
+CATEGORIES:VA State Parks
+LOCATION:Carriage Barn in the Historic Area\, Sky Meadows State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-10-31-17-58-25-5
+ 31380-pz5
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-10-31-17-58-25-531380-pz5\n\n...Winter is here to stay\, so join us fo
+ r a cozy winter-themed program celebrating Virginia’s year-round birds!
+END:VEVENT
+BEGIN:VEVENT
+UID:687e8877dd0acc11cf072d57@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261213T140000
+DTEND;TZID=America/New_York:20261213T153000
+SUMMARY:Lake Accotink: The Despised Five - Meet Winter's Misunderstood
+CATEGORIES:Fairfax County Parks
+LOCATION:Lake Accotink\, 7500 Accotink Park Road\, Springfield\, VA 22150
+URL:https://www.fairfaxcounty.gov/parks/lake-accotink/despised-five/121326
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/lake-accotink/d
+ espised-five/121326\n\n(6-Adult) Bats\, snakes\, spiders\, opossums\, vult
+ ures—winter's least-loved…...\nPrice: $12.00
+END:VEVENT
+BEGIN:VEVENT
+UID:f01e171bd9188c8c9a17a348@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261213T113000
+DTEND;TZID=America/New_York:20261213T121500
+SUMMARY:Mason Neck: Eagle Watch
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-16-00-28-3
+ 67018-ba3
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-16-00-28-367018-ba3\n\nWho was Elizabeth Hartwell?
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69073ed48af9c2edb9ad29@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261213T143000
+DTEND;TZID=America/New_York:20261213T151500
+SUMMARY:Mason Neck: Waterfowl Prowl
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center Back Patio\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-16-01-27-3
+ 72737-jlp
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-16-01-27-372737-jlp\n\nMason Neck State Park is a popular gather
+ ing place for many different species of birds that use the beneficial wetl
+ and habitat as a rest stop while on their migratory journey. This time of 
+ year is a particularly great time to observe which waterfowl have made Mas
+ on Neck their winter home.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a91c1762ad5af8cb722a71f@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T203000
+SUMMARY:NVBA: Birds in Watercolor: Carolina Wren with Ronna Fujisawa
+CATEGORIES:NVBA
+LOCATION:Virtual
+URL:https://www.eventbrite.com/e/2005063124781?aff=oddtdtcreator
+DESCRIPTION:Event page: https://www.eventbrite.com/e/2005063124781?aff=oddt
+ dtcreator\n\nType: Classes & Workshops\nHosted by: Northern Virginia Bird 
+ Alliance\n$23 for members\, $33 for non-members\nJoin this online watercol
+ or class and learn to paint a Carolina Wren alongside Ronna Fujisawa. Ronn
+ a's class is beginner-friendly and open to all levels of watercolor experi
+ ence.\nListed on: https://www.nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:a896d1c6210e71e7021e03b3@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261216T093000
+DTEND;TZID=America/New_York:20261216T113000
+SUMMARY:NVBA: Lockwood Invasive Plant Removal
+CATEGORIES:NVBA
+LOCATION:Lockwood/Elmwood Housing Complex\, 6060 Wilson Blvd\, Arlington\, 
+ VA 22205
+URL:https://www.signupgenius.com/go/10C0444AAAF23A6FFCE9-64809935-test#/
+DESCRIPTION:Event page: https://www.signupgenius.com/go/10C0444AAAF23A6FFCE
+ 9-64809935-test#/\n\nType: Habitat Restoration\nHelp the Stretch Our Parks
+  program improve and expand habitat for birds and other pollinators and wi
+ ldlife at Lockwood/Elmwood Housing Complex in Arlington.\nListed on: https
+ ://www.nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:714f5264b9d66b7cff564f15@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261216T073000
+DTEND;TZID=America/New_York:20261216T120000
+SUMMARY:NVBA: Natural Resource Survey at Occoquan Bay NWR
+CATEGORIES:NVBA
+LOCATION:Occoquan Bay National Wildlife Refuge\, 13950 Dawson Beach Road\, 
+ Woodbridge\, VA 22191
+URL:https://www.nvbirdalliance.org/natural-resource-surveys
+DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
+ veys\n\nType: Citizen Science\nIf you would like to discover native birds\
+ , other fauna and flora — in the company of dedicated citizen scientists
+  — then consider joining one or more of our continuing natural resource 
+ surveys! Click the 'Sign Up' button for more information\, including speci
+ fic directions for where to meet the survey group.\nListed on: https://www
+ .nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:06055c2efc49f2728bd3f737@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261217T103000
+DTEND;TZID=America/New_York:20261217T111500
+SUMMARY:Leesylvania: Little Rangers at Prince William Libraries
+CATEGORIES:VA State Parks
+LOCATION:Prince William County Public Libraries\, Leesylvania State Park\, 
+ VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-13-15-08-02-3
+ 65039-l3w
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-13-15-08-02-365039-l3w\n\nRangers from Leesylvania State Park will 
+ take your little ones on a nature adventure with reading\, games\, and cra
+ fts.
+END:VEVENT
+BEGIN:VEVENT
+UID:e9b55153bfb5792a0594f440@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261218T140000
+DTEND;TZID=America/New_York:20261218T150000
+SUMMARY:Sky Meadows: Critter Chow
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Sky Meadows State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-01-06-11-56-40-2
+ 43432-43a
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-01-06-11-56-40-243432-43a\n\nMeet Gertie and Birdie\, our Educational 
+ Ambassadors\, and interact with our knowledgeable rangers while they care 
+ for these beloved critters.
+END:VEVENT
+BEGIN:VEVENT
+UID:0d867dc7341c38d9f39f7ddd@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T120000
+SUMMARY:Culpeper Battlefields: What a Hoot!
+CATEGORIES:VA State Parks
+LOCATION:9465 General Winder Rapidan\, VA 22733\, Culpeper Battlefields Sta
+ te Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-12-13-43-53-0
+ 88218-hef
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-12-13-43-53-088218-hef\n\nCreate a hand-made\, nature-inspired souv
+ enir to take home. Use small natural items from the park and create your o
+ wn personal pinecone owl.
+END:VEVENT
+BEGIN:VEVENT
+UID:fb82d9ec6e9f67c57f6c836e@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261219T143000
+DTEND;TZID=America/New_York:20261219T151500
+SUMMARY:Mason Neck: Makin' Tracks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-16-04-20-1
+ 14734-xsf
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-16-04-20-114734-xsf\n\nWatch your step\, you might be stepping o
+ n an animal track!
+END:VEVENT
+BEGIN:VEVENT
+UID:e8193052c8e0e2129ac8e232@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261219T113000
+DTEND;TZID=America/New_York:20261219T133000
+SUMMARY:Mason Neck: Ranger at the Refuge: Tundra Swans
+CATEGORIES:VA State Parks
+LOCATION:Woodmarsh Trail Observation Deck at Elizabeth Hartwell Refuge\, Ma
+ son Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-16-02-26-7
+ 94957-dy1
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-16-02-26-794957-dy1\n\nTundra Swans are known for their striking
+  white plumage and long\, graceful necks\, making them a favorite among bi
+ rdwatchers.
+END:VEVENT
+BEGIN:VEVENT
+UID:a50213c24eb1dbca8acba27c@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261219T080000
+DTEND;TZID=America/New_York:20261219T100000
+SUMMARY:NVBA: Bird Outing at Mason Neck State Park
+CATEGORIES:NVBA
+LOCATION:Mason Neck State Park\, 7301 High Point Road\, Lorton\, VA 22079
+URL:https://www.eventbrite.com/e/2004031954523?aff=oddtdtcreator
+DESCRIPTION:Event page: https://www.eventbrite.com/e/2004031954523?aff=oddt
+ dtcreator\n\nType: Bird Outings\nHosted by: Mason Neck State Park\, Northe
+ rn Virginia Bird Alliance\nFREE\nNVBA partners with Mason Neck State Park 
+ to host regular bird outings every month. No experience required - all bir
+ ding levels welcome!\nListed on: https://www.nvbirdalliance.org/nvba-class
+ es-events
+END:VEVENT
+BEGIN:VEVENT
+UID:5f528712a05e327d955c9d77@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261219T140000
+DTEND;TZID=America/New_York:20261219T153000
+SUMMARY:Widewater: Junior Duck Stamp Education Program
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-08-21-07-19-29-0
+ 37727-ct6
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-08-21-07-19-29-037727-ct6\n\nStudents K-12 in public\, private\, or ho
+ meschool are encouraged to participate in our Junior Duck Stamp Education 
+ series\, where they will learn about native waterfowl\, wetlands\, and con
+ servation\, as well as the history of waterfowl hunting on the Widewater p
+ eninsula.
+END:VEVENT
+BEGIN:VEVENT
+UID:02a129e75d7394aee310e394@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261219T090000
+DTEND;TZID=America/New_York:20261219T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-23-9
+ 39967-ixu
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-23-939967-ixu\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+BEGIN:VEVENT
+UID:2945079053f52c794f3b8b57@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T160000
+SUMMARY:Culpeper Battlefields: What a Hoot!
+CATEGORIES:VA State Parks
+LOCATION:9465 General Winder Rapidan\, VA 22733\, Culpeper Battlefields Sta
+ te Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-16-10-34-44-6
+ 12853-onh
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-16-10-34-44-612853-onh\n\nCreate a hand-made\, nature-inspired souv
+ enir to take home. Use small natural items from the park and create your o
+ wn personal pinecone owl.
+END:VEVENT
+BEGIN:VEVENT
+UID:ee117647256d8871fabb914b@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261220T113000
+DTEND;TZID=America/New_York:20261220T121500
+SUMMARY:Mason Neck: Eagle Watch
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-16-05-12-6
+ 09506-nck
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-16-05-12-609506-nck\n\nWho was Elizabeth Hartwell?
+END:VEVENT
+BEGIN:VEVENT
+UID:2d8239c1ba84e764af877ae4@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261220T143000
+DTEND;TZID=America/New_York:20261220T151500
+SUMMARY:Mason Neck: Moon & Me
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-14-16-06-40-1
+ 60899-jlt
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-14-16-06-40-160899-jlt\n\nJoin rangers for an out-of-this-world pro
+ gram.
+END:VEVENT
+BEGIN:VEVENT
+UID:439f470f3beb6b667fcc5856@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261220T140000
+DTEND;TZID=America/New_York:20261220T160000
+SUMMARY:NVBA: DHARA Invasive Plant Removal
+CATEGORIES:NVBA
+LOCATION:Dominion Hills Area Recreation Association\, 6000 Wilson Blvd\, Ar
+ lington\, VA 22205
+URL:https://www.signupgenius.com/go/10C0444AAAF23A6FFCE9-64809935-test#/
+DESCRIPTION:Event page: https://www.signupgenius.com/go/10C0444AAAF23A6FFCE
+ 9-64809935-test#/\n\nType: Habitat Restoration\nHelp improve wildlife habi
+ tat at Dominion Hills Area Recreation Association in Arlington.\nListed on
+ : https://www.nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:ace5fee8292ffc5264e21e8a@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261220T080000
+DTEND;TZID=America/New_York:20261220T140000
+SUMMARY:Sweet Run: Christmas Bird Count
+CATEGORIES:VA State Parks
+LOCATION:main parking lot\, near pollinator garden.\, Sweet Run State Park\
+ , VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-10-06-15-40-18-9
+ 94868-f3u
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-10-06-15-40-18-994868-f3u\n\nCalling all birders!
+END:VEVENT
+BEGIN:VEVENT
+UID:3b86348af19b5092b6e8a390@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T150000
+SUMMARY:Mason Neck: Community Clean-up Day: Tidy our Shores and Trails
+CATEGORIES:VA State Parks
+LOCATION:Various Locations throughout the Park\, Mason Neck State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-18-14-36-25-4
+ 57445-w0c
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-18-14-36-25-457445-w0c\n\nBecome a steward of nature while building
+  your local community and connecting with the people near you that share a
+  passion for the outdoors. Meet with rangers at the Mason Neck State Park 
+ Visitor Center for a short talk about conservation and to get supplies to 
+ clean up the trash that washes onto the shoreline or is left and scattered
+  along the trails and recreational areas. Clean-Up days are self-paced\, s
+ o come clean our shoreline for as much time as you can spare to make a dif
+ ference at the park.
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ccb7746a13d1b5b55bf1f7@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T100000
+SUMMARY:NVBA: Holiday Bird Outing at Huntley Meadows
+CATEGORIES:NVBA
+LOCATION:Huntley Meadows Park\, 3701 Lockheed Blvd\, Alexandria\, VA 22306
+URL:https://www.eventbrite.com/e/bird-walk-in-huntley-meadows-park-tickets-
+ 2005322506599?aff=erelpanelorg
+DESCRIPTION:Event page: https://www.eventbrite.com/e/bird-walk-in-huntley-m
+ eadows-park-tickets-2005322506599?aff=erelpanelorg\n\nType: Bird Outings\n
+ Hosted by: Northern Virginia Bird Alliance\nFREE\nJoin us for a post-holid
+ ay bird outing! Huntley Meadows Park is widely regarded as one of the top 
+ birding destinations in the greater Washington\, DC area\, with more than 
+ 200 species documented over time. Its expansive wetlands\, open meadows\, 
+ and mature woodlands create diverse habitats that attract birds year-round
+ \, including both local residents and seasonal migrants.\nListed on: https
+ ://www.nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:828cd65c161dcece33e18da1@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T160000
+SUMMARY:NVBA: Powhatan Springs Invasive Plant Removal
+CATEGORIES:NVBA
+LOCATION:Powhatan Springs Skate Park\, 6020 Wilson Blvd\, Arlington\, VA 22
+ 205
+URL:https://www.signupgenius.com/go/10C0444AAAF23A6FFCE9-64809935-test#/
+DESCRIPTION:Event page: https://www.signupgenius.com/go/10C0444AAAF23A6FFCE
+ 9-64809935-test#/\n\nType: Habitat Restoration\nHelp improve wildlife habi
+ tat at Powhatan Springs Skate Park in Arlington.\nListed on: https://www.n
+ vbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:fb5f1a420d66546dabef2832@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T103000
+SUMMARY:Leesylvania: Hike into the New Year
+CATEGORIES:VA State Parks
+LOCATION:Lee's Wood Trail\, Leesylvania State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-10-30-10-14-47-8
+ 09340-3db
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-10-30-10-14-47-809340-3db\n\nHike into 2027 at Leesylvania State Park.
+END:VEVENT
+BEGIN:VEVENT
+UID:684a2fce74d5b6b7c851368c@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+SUMMARY:NVBA: How to Help Birds of Conservation Concern in Northern Virgini
+ a
+CATEGORIES:NVBA
+LOCATION:Virtual
+URL:https://www.eventbrite.com/e/how-to-help-birds-of-conservation-concern-
+ in-northern-virginia-tickets-2004677036982?aff=erelpanelorg
+DESCRIPTION:Event page: https://www.eventbrite.com/e/how-to-help-birds-of-c
+ onservation-concern-in-northern-virginia-tickets-2004677036982?aff=erelpan
+ elorg\n\nType: Classes & Workshops\nHosted by: Northern Virginia Bird Alli
+ ance\nFREE\nWhat do Wood Thrushes\, Eastern Meadowlarks\, and King Rails h
+ ave in common? They are among ten bird species of conservation concern tha
+ t breed in or migrate through Northern Virginia. Join the Northern Virgini
+ a Bird Alliance for an informative webinar with Dr. Greg Butcher\, who wil
+ l introduce us to ten birds of conservation concern in Virginia\, explore 
+ what population trends tell us about their future\, discuss what scientist
+ s know about the likely causes of their declines\, and talk about what we 
+ can do to improve their prospects.\nListed on: https://www.nvbirdalliance.
+ org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fe1472e8a555c396bb9d5@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T113000
+SUMMARY:Burke Lake: Winter Bird Walk
+CATEGORIES:Fairfax County Parks
+LOCATION:Burke Lake Park\, 7315 Ox Road\, Fairfax Station\, VA 22039
+URL:https://www.fairfaxcounty.gov/parks/burke-lake/winter-bird-walk/010927
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/burke-lake/wint
+ er-bird-walk/010927\n\n(4-Adult) Take a hike through the woods with a natu
+ ralist to listen and look…...\nPrice: $12.00
+END:VEVENT
+BEGIN:VEVENT
+UID:1ff136941878c113b03f71db@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270109T130000
+DTEND;TZID=America/New_York:20270109T133000
+SUMMARY:Westmoreland: Bird Feeder Builders
+CATEGORIES:VA State Parks
+LOCATION:Discovery Center\, Westmoreland State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-25-10-08-39-5
+ 92099-0cx
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-25-10-08-39-592099-0cx\n\nHelp feed our feathered friends in the ch
+ illy season!
+END:VEVENT
+BEGIN:VEVENT
+UID:702eff73ab8cafc543fdb5dd@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T101500
+SUMMARY:Westmoreland: Westmoreland Bird Walk
+CATEGORIES:VA State Parks
+LOCATION:Rock Springs Pond Trailhead\, Westmoreland State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-25-10-04-54-6
+ 60037-7i2
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-25-10-04-54-660037-7i2\n\nAre you looking to level-up your birding 
+ skills? Join us for a guided birding walk along the scenic\, paved\, one-m
+ ile Rock Spring Pond Trail at Westmoreland.
+END:VEVENT
+BEGIN:VEVENT
+UID:46d13300b4fd083740202ab5@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270112T090000
+DTEND;TZID=America/New_York:20270112T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-23-9
+ 61941-xyc
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-23-961941-xyc\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+BEGIN:VEVENT
+UID:3715c971cf6836dded94191b@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270113T073000
+DTEND;TZID=America/New_York:20270113T120000
+SUMMARY:NVBA: Natural Resource Survey at Meadowood Special Recreation Area
+CATEGORIES:NVBA
+LOCATION:Meadowood Recreation Area\, 10406 Gunston Road\, Lorton\, VA 22079
+URL:https://www.nvbirdalliance.org/natural-resource-surveys
+DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
+ veys\n\nType: Citizen Science\nIf you would like to discover native birds\
+ , other fauna and flora — in the company of dedicated citizen scientists
+  — then consider joining one or more of our continuing natural resource 
+ surveys! Click the 'Sign Up' button for more information\, including speci
+ fic directions for where to meet the survey group.\nListed on: https://www
+ .nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:dc891b7d2fff84f62b1bb8cc@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T100000
+SUMMARY:Ellanor C. Lawrence: Winter Bird Walk
+CATEGORIES:Fairfax County Parks
+LOCATION:Ellanor C. Lawrence Park\, Visitor Center & Amphitheater\, Chantil
+ ly\, VA 20151
+URL:https://www.fairfaxcounty.gov/parks/eclawrence/winter-bird-walk/011627
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/eclawrence/wint
+ er-bird-walk/011627\n\n(4-Adult) Take a hike through the woods with a natu
+ ralist to listen and look…...\nPrice: $9.00
+END:VEVENT
+BEGIN:VEVENT
+UID:275c0eeb3fe3c753239fd101@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270116T183000
+DTEND;TZID=America/New_York:20270116T193000
+SUMMARY:Hidden Oaks Nature Center: All About Owls Campfire
+CATEGORIES:Fairfax County Parks
+LOCATION:Hidden Oaks Nature Center\, 7701 Royce Street\, Annandale\, VA 220
+ 03
+URL:https://www.fairfaxcounty.gov/parks/hidden-oaks/all-about-owls-campfire
+ /011627
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/hidden-oaks/all
+ -about-owls-campfire/011627\n\n(4-Adult) Barred owls inhabit our stream va
+ lley parks. Learn to identify these…...\nPrice: $10.00
+END:VEVENT
+BEGIN:VEVENT
+UID:e953266924462aa6d869e97d@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270116T140000
+DTEND;TZID=America/New_York:20270116T153000
+SUMMARY:Widewater: Junior Duck Stamp Education Program
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-08-21-07-19-29-0
+ 56523-7hz
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-08-21-07-19-29-056523-7hz\n\nStudents K-12 in public\, private\, or ho
+ meschool are encouraged to participate in our Junior Duck Stamp Education 
+ series\, where they will learn about native waterfowl\, wetlands\, and con
+ servation\, as well as the history of waterfowl hunting on the Widewater p
+ eninsula.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef2530637a41153c16605b5f@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270118T100000
+DTEND;TZID=America/New_York:20270118T120000
+SUMMARY:Lake Accotink: Animal Olympics - How Wildlife Beats the Cold
+CATEGORIES:Fairfax County Parks
+LOCATION:Lake Accotink\, 7500 Accotink Park Road\, Springfield\, VA 22150
+URL:https://www.fairfaxcounty.gov/parks/lake-accotink/animal-olympics/01182
+ 7
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/lake-accotink/a
+ nimal-olympics/011827\n\n(5-12 yrs.) Race like a fox\, hibernate like a be
+ ar\, hunt like an owl and store…...\nPrice: $16.00
+END:VEVENT
+BEGIN:VEVENT
+UID:8097a5fe12fb7696b447a5bf@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T113000
+SUMMARY:Burke Lake: Birds and Beans
+CATEGORIES:Fairfax County Parks
+LOCATION:Burke Lake Park\, 7315 Ox Road\, Fairfax Station\, VA 22039
+URL:https://www.fairfaxcounty.gov/parks/burke-lake/birds-beans/012327
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/burke-lake/bird
+ s-beans/012327\n\n(4-Adult) Enjoy a hot cup of coffee while you hike with 
+ a naturalist and look…...\nPrice: $14.00
+END:VEVENT
+BEGIN:VEVENT
+UID:b41d0707621a43dbd27aa700@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270124T180000
+DTEND;TZID=America/New_York:20270124T193000
+SUMMARY:Hidden Pond Nature Center: Owl Prowl
+CATEGORIES:Fairfax County Parks
+LOCATION:Hidden Pond Nature Center\, 8511 Greeley Blvd.\, Springfield\, VA 
+ 22152
+URL:https://www.fairfaxcounty.gov/parks/hidden-pond/owl-prowl/012427
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/hidden-pond/owl
+ -prowl/012427\n\n(5-Adult) Discover the amazing world of owls. Learn about
+  their unique…...\nPrice: $12.00
+END:VEVENT
+BEGIN:VEVENT
+UID:e8af1277a6e5ef45407d84e7@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270127T073000
+DTEND;TZID=America/New_York:20270127T120000
+SUMMARY:NVBA: Natural Resource Survey at Occoquan Bay NWR
+CATEGORIES:NVBA
+LOCATION:Occoquan Bay National Wildlife Refuge\, 13950 Dawson Beach Road\, 
+ Woodbridge\, VA 22191
+URL:https://www.nvbirdalliance.org/natural-resource-surveys
+DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
+ veys\n\nType: Citizen Science\nIf you would like to discover native birds\
+ , other fauna and flora — in the company of dedicated citizen scientists
+  — then consider joining one or more of our continuing natural resource 
+ surveys! Click the 'Sign Up' button for more information\, including speci
+ fic directions for where to meet the survey group.\nListed on: https://www
+ .nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:748b3beff01f7be528ce28fe@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-23-9
+ 86664-r96
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-23-986664-r96\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+BEGIN:VEVENT
+UID:b030325c11e9c0f3fd52a857@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270206T140000
+DTEND;TZID=America/New_York:20270206T153000
+SUMMARY:Hidden Pond Nature Center: Birding for Everyone - Celebrating Black
+  Birders
+CATEGORIES:Fairfax County Parks
+LOCATION:Hidden Pond Nature Center\, 8511 Greeley Blvd.\, Springfield\, VA 
+ 22152
+URL:https://www.fairfaxcounty.gov/parks/hidden-pond/celebrating-black-birde
+ rs/020627
+DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/hidden-pond/cel
+ ebrating-black-birders/020627\n\n(8-Adult) Celebrate Black History Month b
+ y exploring the history and…...\nPrice: $12.00
+END:VEVENT
+BEGIN:VEVENT
+UID:452ad82763526d6966a9265b@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270209T090000
+DTEND;TZID=America/New_York:20270209T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-24-0
+ 09210-j6b
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-24-009210-j6b\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+BEGIN:VEVENT
+UID:c754420cde918ece8b8c8224@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270210T073000
+DTEND;TZID=America/New_York:20270210T120000
+SUMMARY:NVBA: Natural Resource Survey at Meadowood Special Recreation Area
+CATEGORIES:NVBA
+LOCATION:Meadowood Recreation Area\, 10406 Gunston Road\, Lorton\, VA 22079
+URL:https://www.nvbirdalliance.org/natural-resource-surveys
+DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
+ veys\n\nType: Citizen Science\nIf you would like to discover native birds\
+ , other fauna and flora — in the company of dedicated citizen scientists
+  — then consider joining one or more of our continuing natural resource 
+ surveys! Click the 'Sign Up' button for more information\, including speci
+ fic directions for where to meet the survey group.\nListed on: https://www
+ .nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:c711cfae14c414dd80612c33@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270213T093000
+DTEND;TZID=America/New_York:20270213T110000
+SUMMARY:Sweet Run: Great Backyard Bird Count at Sweet Run
+CATEGORIES:VA State Parks
+LOCATION:Interpretive Center\, Sweet Run State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-11-24-10-22-36-1
+ 73750-5bk
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-11-24-10-22-36-173750-5bk\n\nSweet Run may not be the first place that
+  comes to mind for a backyard bird count\, but this land has supported an 
+ active community of farmsteads and residences since the 1840s.
+END:VEVENT
+BEGIN:VEVENT
+UID:8db48ef6aad3e46526af7fe0@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270220T140000
+DTEND;TZID=America/New_York:20270220T153000
+SUMMARY:Widewater: Junior Duck Stamp Education Program
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-08-21-07-19-29-0
+ 76007-r3t
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-08-21-07-19-29-076007-r3t\n\nStudents K-12 in public\, private\, or ho
+ meschool are encouraged to participate in our Junior Duck Stamp Education 
+ series\, where they will learn about native waterfowl\, wetlands\, and con
+ servation\, as well as the history of waterfowl hunting on the Widewater p
+ eninsula.
+END:VEVENT
+BEGIN:VEVENT
+UID:a5945f72c4bda042553dbcaf@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270221T140000
+DTEND;TZID=America/New_York:20270221T150000
+SUMMARY:NVBA: Bird Guide Orientation
+CATEGORIES:NVBA
+LOCATION:NVBA Offices\, 11000 Wildlife Center Drive\, Reston\, VA 20190
+URL:https://www.eventbrite.com/e/bird-guide-orientation-tickets-20046081048
+ 04?aff=erelpanelorg
+DESCRIPTION:Event page: https://www.eventbrite.com/e/bird-guide-orientation
+ -tickets-2004608104804?aff=erelpanelorg\n\nType: Classes & Workshops\nHost
+ ed by: Northern Virginia Bird Alliance\, Reston Association\nFREE\nJoin No
+ rthern Virginia Bird Alliance (NVBA) for an interactive session with guide
+ s from our partner organization\, Reston Association\, on how to lead welc
+ oming\, inclusive\, and enjoyable bird outings that inspire others to lear
+ n about and appreciate birds. Designed for both experienced and prospectiv
+ e bird walk leaders\, this session will explore effective techniques for g
+ uiding groups\, engaging participants of different experience levels\, and
+  creating rewarding birding experiences.\nListed on: https://www.nvbirdall
+ iance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:aa8bc79c3aceafea2564571a@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270224T073000
+DTEND;TZID=America/New_York:20270224T120000
+SUMMARY:NVBA: Natural Resource Survey at Occoquan Bay NWR
+CATEGORIES:NVBA
+LOCATION:Occoquan Bay National Wildlife Refuge\, 13950 Dawson Beach Road\, 
+ Woodbridge\, VA 22191
+URL:https://www.nvbirdalliance.org/natural-resource-surveys
+DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
+ veys\n\nType: Citizen Science\nIf you would like to discover native birds\
+ , other fauna and flora — in the company of dedicated citizen scientists
+  — then consider joining one or more of our continuing natural resource 
+ surveys! Click the 'Sign Up' button for more information\, including speci
+ fic directions for where to meet the survey group.\nListed on: https://www
+ .nvbirdalliance.org/nvba-classes-events
+END:VEVENT
+BEGIN:VEVENT
+UID:ea2d3bca1678065027e80de3@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270227T090000
+DTEND;TZID=America/New_York:20270227T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-24-0
+ 34893-kl3
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-24-034893-kl3\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+BEGIN:VEVENT
+UID:328e83127552d814d4e53875@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270309T090000
+DTEND;TZID=America/New_York:20270309T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-24-0
+ 57238-cpx
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-24-057238-cpx\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+BEGIN:VEVENT
+UID:88f9d1aebe1f7c641ecd0576@birding-calendar
+DTSTAMP:20261205T215737Z
+DTSTART;TZID=America/New_York:20270327T090000
+DTEND;TZID=America/New_York:20270327T103000
+SUMMARY:Widewater: Winter Birding Walks
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Widewater State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-09-28-13-24-24-0
+ 83335-zth
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-09-28-13-24-24-083335-zth\n\n"As long as a live\, I'll hear waterfalls
+  and birds and winds sing." -- John Muir Widewater State Park is pleased t
+ o offer Winter Birding Walks from November 2026 thru March 2027! Join our 
+ experienced birder and volunteer\, Lisa\, on an exploration of our incredi
+ bly diverse park throughout the cooler months.
+END:VEVENT
+END:VCALENDAR
