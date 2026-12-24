@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c1ccb7746a13d1b5b55bf1f7@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T100000
 SUMMARY:NVBA: Holiday Bird Outing at Huntley Meadows
@@ -46,7 +46,7 @@ DESCRIPTION:Event page: https://www.eventbrite.com/e/bird-walk-in-huntley-m
 END:VEVENT
 BEGIN:VEVENT
 UID:1aded736fd6f08f0007bfa6c@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T110000
 SUMMARY:GW Parkway: Bird Walk at Great Falls Park
@@ -69,7 +69,7 @@ DESCRIPTION:Event page: https://www.nps.gov/planyourvisit/event-details.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:828cd65c161dcece33e18da1@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T160000
 SUMMARY:NVBA: Powhatan Springs Invasive Plant Removal
@@ -84,7 +84,7 @@ DESCRIPTION:Event page: https://www.signupgenius.com/go/10C0444AAAF23A6FFCE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb5f1a420d66546dabef2832@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T103000
 SUMMARY:Leesylvania: Hike into the New Year
@@ -97,7 +97,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:87259a857a860ee4c68439ee@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T093000
 SUMMARY:Mason Neck: Early-Bird Hike: Kane's Creek to Eagle Spur Trail
@@ -112,7 +112,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea853bd18ac2e503d661305@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270101T143000
 DTEND;TZID=America/New_York:20270101T160000
 SUMMARY:Mason Neck: High Point Trail Hike and Roll
@@ -127,7 +127,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:c087a3bb68354f3e3e3a1b69@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T150000
 SUMMARY:Mason Neck: Trails Scavenger Hunt
@@ -141,7 +141,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:b49d400940238d6a2e94e58a@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270102T113000
 DTEND;TZID=America/New_York:20270102T121500
 SUMMARY:Mason Neck: Waterfowl Prowl
@@ -158,7 +158,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8e40b516f0af94030d9e90@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270103T143000
 DTEND;TZID=America/New_York:20270103T151500
 SUMMARY:Mason Neck: Moon & Me
@@ -172,7 +172,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:684a2fce74d5b6b7c851368c@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
 SUMMARY:NVBA: How to Help Birds of Conservation Concern in Northern Virgini
@@ -196,7 +196,7 @@ DESCRIPTION:Event page: https://www.eventbrite.com/e/how-to-help-birds-of-c
 END:VEVENT
 BEGIN:VEVENT
 UID:16b5634c1978c70c4cbb775a@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270108T140000
 DTEND;TZID=America/New_York:20270108T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -211,7 +211,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:6b2fe1472e8a555c396bb9d5@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T113000
 SUMMARY:Burke Lake: Winter Bird Walk
@@ -224,7 +224,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/burke-lake/wint
 END:VEVENT
 BEGIN:VEVENT
 UID:51d5b2c08c99e10a926752a1@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270109T113000
 DTEND;TZID=America/New_York:20270109T131500
 SUMMARY:Mason Neck: Ranger at the Refuge: Tundra Swans
@@ -240,7 +240,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:1ff136941878c113b03f71db@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T133000
 SUMMARY:Westmoreland: Bird Feeder Builders
@@ -254,7 +254,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:702eff73ab8cafc543fdb5dd@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T101500
 SUMMARY:Westmoreland: Westmoreland Bird Walk
@@ -269,7 +269,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:58a07539ae6615c401155994@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T150000
 SUMMARY:Caledon: Eagle Tour
@@ -283,7 +283,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:ba3d75ec3cf7de6ff835e5dd@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270110T113000
 DTEND;TZID=America/New_York:20270110T121500
 SUMMARY:Mason Neck: Eagle Watch
@@ -298,7 +298,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:46d13300b4fd083740202ab5@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270112T090000
 DTEND;TZID=America/New_York:20270112T103000
 SUMMARY:Widewater: Winter Birding Walks
@@ -315,7 +315,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:63bbc5a0bf36d28ca782e208@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270113T103000
 DTEND;TZID=America/New_York:20270113T111500
 SUMMARY:Leesylvania: Little Rangers at Prince William Libraries
@@ -331,7 +331,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:3715c971cf6836dded94191b@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270113T073000
 DTEND;TZID=America/New_York:20270113T120000
 SUMMARY:NVBA: Natural Resource Survey at Meadowood Special Recreation Area
@@ -348,7 +348,7 @@ DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
 END:VEVENT
 BEGIN:VEVENT
 UID:e916ea80430e92ab6dd59e69@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270115T100000
 DTEND;TZID=America/New_York:20270115T110000
 SUMMARY:Leesylvania: Homeschool Series: Leesylvania Ladders
@@ -362,7 +362,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:566d095f57eb5de54f735f1c@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270115T140000
 DTEND;TZID=America/New_York:20270115T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -377,7 +377,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:dc891b7d2fff84f62b1bb8cc@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T100000
 SUMMARY:Ellanor C. Lawrence: Winter Bird Walk
@@ -391,7 +391,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/eclawrence/wint
 END:VEVENT
 BEGIN:VEVENT
 UID:275c0eeb3fe3c753239fd101@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270116T183000
 DTEND;TZID=America/New_York:20270116T193000
 SUMMARY:Hidden Oaks Nature Center: All About Owls Campfire
@@ -406,7 +406,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/hidden-oaks/all
 END:VEVENT
 BEGIN:VEVENT
 UID:b96d84c0e2063bb28eec30f3@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270116T100000
 DTEND;TZID=America/New_York:20270116T120000
 SUMMARY:Mason Neck: Hike for the Love of Hiking
@@ -420,7 +420,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e8a8b1a3ad4b522dbfdd6784@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270116T113000
 DTEND;TZID=America/New_York:20270116T131500
 SUMMARY:Mason Neck: Ranger at the Refuge: Tundra Swans
@@ -436,7 +436,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e953266924462aa6d869e97d@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270116T140000
 DTEND;TZID=America/New_York:20270116T153000
 SUMMARY:Widewater: Junior Duck Stamp Education Program
@@ -453,7 +453,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:f826c4a850e5401f9f099b72@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270117T143000
 DTEND;TZID=America/New_York:20270117T151500
 SUMMARY:Mason Neck: Wildlife Wonders
@@ -467,7 +467,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:ef2530637a41153c16605b5f@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270118T100000
 DTEND;TZID=America/New_York:20270118T120000
 SUMMARY:Lake Accotink: Animal Olympics - How Wildlife Beats the Cold
@@ -481,7 +481,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/lake-accotink/a
 END:VEVENT
 BEGIN:VEVENT
 UID:0f3605294a01b51b7f42c225@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270119T103000
 DTEND;TZID=America/New_York:20270119T111500
 SUMMARY:Leesylvania: Little Rangers at Prince William Libraries
@@ -497,7 +497,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:a451c18b7c2656473850856d@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270122T140000
 DTEND;TZID=America/New_York:20270122T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -512,7 +512,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:8097a5fe12fb7696b447a5bf@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T113000
 SUMMARY:Burke Lake: Birds and Beans
@@ -525,7 +525,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/burke-lake/bird
 END:VEVENT
 BEGIN:VEVENT
 UID:019d1addac8c03db1a4696f0@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270123T113000
 DTEND;TZID=America/New_York:20270123T121500
 SUMMARY:Mason Neck: Native Americans of Mason Neck
@@ -538,7 +538,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:62579c627760a5726abe8711@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270123T093000
 DTEND;TZID=America/New_York:20270123T103000
 SUMMARY:Piscataway: Accokeek Bird Walk
@@ -561,7 +561,7 @@ DESCRIPTION:Event page: https://www.nps.gov/planyourvisit/event-details.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:b41d0707621a43dbd27aa700@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270124T180000
 DTEND;TZID=America/New_York:20270124T193000
 SUMMARY:Hidden Pond Nature Center: Owl Prowl
@@ -575,7 +575,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/hidden-pond/owl
 END:VEVENT
 BEGIN:VEVENT
 UID:c513b6fe116a5e8ef98f8b27@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270124T143000
 DTEND;TZID=America/New_York:20270124T151500
 SUMMARY:Mason Neck: Feather Mania
@@ -589,7 +589,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e8af1277a6e5ef45407d84e7@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270127T073000
 DTEND;TZID=America/New_York:20270127T120000
 SUMMARY:NVBA: Natural Resource Survey at Occoquan Bay NWR
@@ -607,7 +607,7 @@ DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
 END:VEVENT
 BEGIN:VEVENT
 UID:21c2771e35a17ae138b1ea6d@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270129T140000
 DTEND;TZID=America/New_York:20270129T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -622,7 +622,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e068ba5f4a1d087e62f0812e@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T120000
 SUMMARY:Caledon: Waterfowl & Woodpeckers of Winter
@@ -636,7 +636,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:414256dd197211d5f513da61@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270130T174500
 DTEND;TZID=America/New_York:20270130T191500
 SUMMARY:Huntley Meadows: Family Owl Outing
@@ -650,7 +650,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/huntley-meadows
 END:VEVENT
 BEGIN:VEVENT
 UID:33609049437920d4663e72a0@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T150000
 SUMMARY:Mason Neck: Community Clean-up Day: Tidy our Shores and Trails
@@ -670,7 +670,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:978cb7aee792ac30089fd6fd@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270130T143000
 DTEND;TZID=America/New_York:20270130T151500
 SUMMARY:Mason Neck: Pinecone Birdfeeder Craft
@@ -685,7 +685,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:748b3beff01f7be528ce28fe@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T103000
 SUMMARY:Widewater: Winter Birding Walks
@@ -702,7 +702,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:9c3721e0f8fc1558055386b0@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270131T113000
 DTEND;TZID=America/New_York:20270131T121500
 SUMMARY:Mason Neck: Campfire and Cocoa
@@ -716,7 +716,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c491d6ef7f07acf576b57b@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270205T140000
 DTEND;TZID=America/New_York:20270205T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -731,7 +731,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:6addc55ce51bbc7d5d7db80e@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270206T173000
 DTEND;TZID=America/New_York:20270206T190000
 SUMMARY:Burke Lake: Owl Prowl and Campfire
@@ -745,7 +745,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/burke-lake/owl-
 END:VEVENT
 BEGIN:VEVENT
 UID:b030325c11e9c0f3fd52a857@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270206T140000
 DTEND;TZID=America/New_York:20270206T153000
 SUMMARY:Hidden Pond Nature Center: Birding for Everyone - Celebrating Black
@@ -761,7 +761,7 @@ DESCRIPTION:Event page: https://www.fairfaxcounty.gov/parks/hidden-pond/cel
 END:VEVENT
 BEGIN:VEVENT
 UID:4153d855dbf11629e4da8bf6@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270206T070000
 DTEND;TZID=America/New_York:20270207T150000
 SUMMARY:NVBA: Winter Waterfowl Count
@@ -779,7 +779,7 @@ DESCRIPTION:Event page: https://www.nvbirdalliance.org/winter-waterfowl-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:452ad82763526d6966a9265b@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270209T090000
 DTEND;TZID=America/New_York:20270209T103000
 SUMMARY:Widewater: Winter Birding Walks
@@ -796,7 +796,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:c754420cde918ece8b8c8224@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270210T073000
 DTEND;TZID=America/New_York:20270210T120000
 SUMMARY:NVBA: Natural Resource Survey at Meadowood Special Recreation Area
@@ -813,7 +813,7 @@ DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
 END:VEVENT
 BEGIN:VEVENT
 UID:4d88691f5a3668fd207d75bc@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270212T140000
 DTEND;TZID=America/New_York:20270212T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -828,7 +828,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:c711cfae14c414dd80612c33@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270213T093000
 DTEND;TZID=America/New_York:20270213T110000
 SUMMARY:Sweet Run: Great Backyard Bird Count at Sweet Run
@@ -843,7 +843,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:b6c865827a0f419743410482@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270214T130000
 DTEND;TZID=America/New_York:20270214T143000
 SUMMARY:Caledon: Love Birds
@@ -856,7 +856,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:a660b1bb6ac6d01773902b4f@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270219T190000
 DTEND;TZID=America/New_York:20270219T210000
 SUMMARY:Caledon: Owl Prowl
@@ -872,7 +872,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:fbeac8e412d631d41bc35bc9@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270219T150000
 DTEND;TZID=America/New_York:20270219T160000
 SUMMARY:Sky Meadows: Critter Chow
@@ -887,7 +887,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:8db48ef6aad3e46526af7fe0@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270220T140000
 DTEND;TZID=America/New_York:20270220T153000
 SUMMARY:Widewater: Junior Duck Stamp Education Program
@@ -904,7 +904,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:a5945f72c4bda042553dbcaf@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270221T140000
 DTEND;TZID=America/New_York:20270221T150000
 SUMMARY:NVBA: Bird Guide Orientation
@@ -926,7 +926,7 @@ DESCRIPTION:Event page: https://www.eventbrite.com/e/bird-guide-orientation
 END:VEVENT
 BEGIN:VEVENT
 UID:aa8bc79c3aceafea2564571a@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270224T073000
 DTEND;TZID=America/New_York:20270224T120000
 SUMMARY:NVBA: Natural Resource Survey at Occoquan Bay NWR
@@ -944,7 +944,7 @@ DESCRIPTION:Event page: https://www.nvbirdalliance.org/natural-resource-sur
 END:VEVENT
 BEGIN:VEVENT
 UID:e99ccc74d536e53271cff259@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270226T140000
 DTEND;TZID=America/New_York:20270226T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -959,7 +959,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:ea2d3bca1678065027e80de3@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270227T090000
 DTEND;TZID=America/New_York:20270227T103000
 SUMMARY:Widewater: Winter Birding Walks
@@ -976,7 +976,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:c65500546fb98fb93a78d99f@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270305T140000
 DTEND;TZID=America/New_York:20270305T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -991,7 +991,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:328e83127552d814d4e53875@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270309T090000
 DTEND;TZID=America/New_York:20270309T103000
 SUMMARY:Widewater: Winter Birding Walks
@@ -1008,7 +1008,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:087b327b617c794024379642@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270312T140000
 DTEND;TZID=America/New_York:20270312T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1023,7 +1023,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:ccef8fc91acfbbcd47618d69@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270319T140000
 DTEND;TZID=America/New_York:20270319T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1038,7 +1038,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:f297a122c32e6ae20c4ab02f@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270326T140000
 DTEND;TZID=America/New_York:20270326T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1053,7 +1053,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:88f9d1aebe1f7c641ecd0576@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270327T090000
 DTEND;TZID=America/New_York:20270327T103000
 SUMMARY:Widewater: Winter Birding Walks
@@ -1070,7 +1070,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:ece2ee503546938ea473869d@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270402T140000
 DTEND;TZID=America/New_York:20270402T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1085,7 +1085,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:14318b24ae7c18ecfe44e6f6@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270409T140000
 DTEND;TZID=America/New_York:20270409T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1100,7 +1100,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e8ad622079504fb9095e228e@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270416T140000
 DTEND;TZID=America/New_York:20270416T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1115,7 +1115,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:78809ce6fbd00a4962b0bbfc@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270423T140000
 DTEND;TZID=America/New_York:20270423T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1130,7 +1130,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:9d2032cc7241f340f1b3d8f6@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270430T140000
 DTEND;TZID=America/New_York:20270430T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1145,7 +1145,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef57ed3d665616ea925bd99@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270507T140000
 DTEND;TZID=America/New_York:20270507T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1160,7 +1160,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:faca91192ea1b916680851d0@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270514T140000
 DTEND;TZID=America/New_York:20270514T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1175,7 +1175,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:63ca98e332ce2a0dba707614@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270521T140000
 DTEND;TZID=America/New_York:20270521T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1190,7 +1190,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:78768a95fabe02154c95c7d4@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270528T140000
 DTEND;TZID=America/New_York:20270528T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1205,7 +1205,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e5a4ab43e775b06df5a4f559@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270604T140000
 DTEND;TZID=America/New_York:20270604T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1220,7 +1220,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8a46141ac90894a0cfa7c9@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270611T140000
 DTEND;TZID=America/New_York:20270611T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1235,7 +1235,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:9be5c9a1381bcd2d9dca39d9@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270618T140000
 DTEND;TZID=America/New_York:20270618T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1250,7 +1250,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:0d52b5503f6ff70889f1bff2@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270625T140000
 DTEND;TZID=America/New_York:20270625T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1265,7 +1265,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:b97a341457640ef95aa7f9dc@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270702T140000
 DTEND;TZID=America/New_York:20270702T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1280,7 +1280,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:cf2f8ba0615936e22436d8fe@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270709T140000
 DTEND;TZID=America/New_York:20270709T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1295,7 +1295,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:f72b1e27510a3278ed06a167@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270716T140000
 DTEND;TZID=America/New_York:20270716T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1310,7 +1310,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:a4f7dc1df6530ac9b68f8ef2@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270723T140000
 DTEND;TZID=America/New_York:20270723T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1325,7 +1325,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:bd6a0e8204910baf1d75c378@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270730T140000
 DTEND;TZID=America/New_York:20270730T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1340,7 +1340,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:f872089d4bf93cd6e769b2cc@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270806T140000
 DTEND;TZID=America/New_York:20270806T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1355,7 +1355,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:470b7350f2a8e23ea7ee4674@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270813T140000
 DTEND;TZID=America/New_York:20270813T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1370,7 +1370,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:f62314e93405bfa15821b387@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270820T140000
 DTEND;TZID=America/New_York:20270820T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1385,7 +1385,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:4a14b262b95ba641264ade3c@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270827T140000
 DTEND;TZID=America/New_York:20270827T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1400,7 +1400,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:03c22ad0639913ed5868a0e3@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270903T140000
 DTEND;TZID=America/New_York:20270903T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1415,7 +1415,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:97c4bf1906fd0f7d4ec86358@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270910T140000
 DTEND;TZID=America/New_York:20270910T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1430,7 +1430,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:59b171f05cbcfa49588adfca@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270917T140000
 DTEND;TZID=America/New_York:20270917T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1445,7 +1445,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:9550cb6188035d4aab43c4c0@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20270924T140000
 DTEND;TZID=America/New_York:20270924T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1460,7 +1460,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ac9ea149dc1b3f8dffd2c6@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271001T140000
 DTEND;TZID=America/New_York:20271001T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1475,7 +1475,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:df315939919f595376fd4cf3@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271008T140000
 DTEND;TZID=America/New_York:20271008T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1490,7 +1490,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:4b6025a6607882b6ac7c287b@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271015T140000
 DTEND;TZID=America/New_York:20271015T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1505,7 +1505,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:d955f203fee5b80676244150@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271022T140000
 DTEND;TZID=America/New_York:20271022T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1520,7 +1520,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:aebb8735b45ce733f25b2a08@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271029T140000
 DTEND;TZID=America/New_York:20271029T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1535,7 +1535,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:b908adad5e1c1eceb20b6279@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271105T140000
 DTEND;TZID=America/New_York:20271105T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1550,7 +1550,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:b189ba4f6a7abbe34659c6e7@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271112T140000
 DTEND;TZID=America/New_York:20271112T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1565,7 +1565,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:e071ae4e0b36125edc9f3979@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271119T140000
 DTEND;TZID=America/New_York:20271119T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1580,7 +1580,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:7b150d243c354a271e49026f@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271126T140000
 DTEND;TZID=America/New_York:20271126T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1595,7 +1595,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:7483dd55f9052b67ff4987cd@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271203T140000
 DTEND;TZID=America/New_York:20271203T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1610,7 +1610,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:b74be76d0e02663bb6da76a1@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271210T140000
 DTEND;TZID=America/New_York:20271210T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1625,7 +1625,7 @@ DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
 END:VEVENT
 BEGIN:VEVENT
 UID:415e596546beef32e428c90d@birding-calendar
-DTSTAMP:20261223T172716Z
+DTSTAMP:20261224T024519Z
 DTSTART;TZID=America/New_York:20271217T140000
 DTEND;TZID=America/New_York:20271217T150000
 SUMMARY:Sky Meadows: Critter Chow
@@ -1635,6 +1635,21 @@ URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-12-15-08-29-50-8
  45087-47u
 DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
  026-12-15-08-29-50-845087-47u\n\nMeet Gertie and Birdie\, our beloved Educ
+ ational Ambassadors\, and join our knowledgeable rangers for a special beh
+ ind-the-scenes look at their daily care.
+END:VEVENT
+BEGIN:VEVENT
+UID:1f1b5b497849685e19d2bced@birding-calendar
+DTSTAMP:20261224T024519Z
+DTSTART;TZID=America/New_York:20271224T140000
+DTEND;TZID=America/New_York:20271224T150000
+SUMMARY:Sky Meadows: Critter Chow
+CATEGORIES:VA State Parks
+LOCATION:Visitor Center\, Sky Meadows State Park\, VA
+URL:https://www.dcr.virginia.gov/state-parks/event?id=2026-12-15-08-29-50-8
+ 67730-hm5
+DESCRIPTION:Event page: https://www.dcr.virginia.gov/state-parks/event?id=2
+ 026-12-15-08-29-50-867730-hm5\n\nMeet Gertie and Birdie\, our beloved Educ
  ational Ambassadors\, and join our knowledgeable rangers for a special beh
  ind-the-scenes look at their daily care.
 END:VEVENT
